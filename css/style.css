@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css?family=El+Messiri');
+
+body
+{
+    font-family: 'El Messiri', 'sans-serif';
+    padding: 0;
+    margin: 0;
+    background-color: #f4f4f4;
+    direction: rtl;
+}
+
+main
+{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+main > section
+{
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+#header
+{
+    background: #353637;
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    border-bottom: 3px solid #32a0c2;
+    padding: 0 10%;
+}
+
+#branding h1 
+{
+    font-size: 28px;
+
+}
+
+
+
+nav > ul 
+{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+#header a 
+{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav > ul > li 
+{
+    margin-left:15px ;
+}
+
+li a 
+{
+    text-decoration: none;
+    color: white;
+}
+
+#header .highlight, #header .current a {
+    color: #32a0c2;
+}
+
+/* showcase & newsletter */
+
+#showcase 
+{
+    min-height: 400px;
+    background: url(../img/img.jpg) no-repeat center;
+    background-size: cover;
+    text-align: center;
+    color: #ffffff;
+}
+
+#showcase h1 
+{
+    margin-top: 100px;
+    font-size: 55px ; 
+    margin-bottom: 10px;
+}
+
+#showcase p
+{
+    font-size: 20px;
+}
+
+#newsletter
+{
+    padding: 15px 10% ;
+    color: #ffffff;
+    background-color: #353637;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+#newsletter h1 
+{
+    font-size: 26px;
+    float: right;
+}
+#newsletter form 
+{
+    /* float: left; */
+    margin-top: 15px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+#newsletter input[type="email"]
+{
+    padding: 4px;
+    height: 25px;
+    width: 250px;
+}
+
+.button
+{
+    height: 38px;
+    background: #cccccc;
+    padding-left: 20px;
+    padding-right: 20px;
+    color:#353637 ;
+}
+
+
+
+@media (max-width: 600px) {
+    #header
+    {
+        text-align: center;
+    }
+    nav 
+    {
+        width: 100%;
+    }
+    #showcase h1 
+    {
+        font-size: 45px ; 
+    }
+    #newsletter
+    {
+        text-align: center;
+    }
+}
+
+/* boxes & footer */
+
+
+
+#boxes
+{
+    margin-top: 20px;
+    padding: 60px 10%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#boxes .box 
+{
+    text-align: center;
+}
+
+@media (max-width: 1020px) {
+    #boxes
+    {
+        flex-direction: column;
+    }
+}
+
+#footer
+{
+    padding: 20px;
+    /* margin-top: 20px; */
+    color: #ffffff;
+    background-color: #32a0c2;
+    text-align: center;
+}
